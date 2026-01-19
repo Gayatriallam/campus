@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  margin: 10px 0;
+}
+
+#search-box {
+  margin: 10px;
+}
+
+#manual-location {
+  margin: 10px;
+}
+
+#location-display {
+  margin: 10px;
+  font-weight: bold;
+}
+
+select, button, input {
+  padding: 8px;
+  margin: 5px;
+}
+
+button {
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0b6cd4;
+}
+
+#map {
+  height: 75vh;  /* Adjusted for new elements */
+  width: 100%;
+}

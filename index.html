@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SVES Smart Campus Navigation</title>
+  <link rel="stylesheet" href="style.css">
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css"
+  />
+</head>
+<body>
+
+  <h2>📍 Shri Vishnu Educational Society – Campus Navigation</h2>
+
+  <div id="search-box">
+    <select id="to">
+      <option value="">Select Destination</option>
+      <option value="Annapurna mess">Annapurna mess</option>
+      <option value="Park">Park</option>
+      <option value="Radio">Radio</option>
+      <option value="Seetha Polytechnic">Seetha Polytechnic</option>
+      <option value="D-Block">D-Block</option>
+      <option value="Chess Board">Chess Board</option>
+      <option value="Open Audi">Open Audi</option>
+      <option value="Sita Audi">Sita Audi</option>
+      <option value="C-Block">C-Block</option>
+      <option value="B-Block">B-Block</option>
+      <option value="A-Block">A-Block</option>
+      <option value="Temples of God">Temples of God</option>
+      <option value="Main gate">Main gate</option>
+    </select>
+    <button onclick="getRoute()">Get Route</button>
+    <button onclick="refreshLocation()">Refresh My Location</button>
+  </div>
+
+  <div id="manual-location">
+  <p>If location is wrong or timed out, enter manually:</p>
+  <button onclick="useManualLocation()">Use Manual Location</button>
+  <input type="number" id="manual-lat" placeholder="Latitude (e.g., 16.5683)" step="0.00001">
+  <input type="number" id="manual-lon" placeholder="Longitude (e.g., 81.5234)" step="0.00001">
+  <button onclick="setManualLocation()">Set Manual Location</button>
+</div>
+
+  <p id="location-display">Current Location: Loading...</p>
+
+  <div id="map"></div>
+
+ <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
